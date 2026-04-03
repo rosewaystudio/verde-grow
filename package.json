@@ -1,0 +1,20 @@
+{
+  "name": "verde-grow",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/rosewaystudio/verde-grow#readme",
+  "bugs": {
+    "url": "https://github.com/rosewaystudio/verde-grow/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rosewaystudio/verde-grow.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
